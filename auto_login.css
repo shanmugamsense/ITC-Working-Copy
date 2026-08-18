@@ -1,0 +1,206 @@
+﻿
+
+.instructions{ box-sizing:border-box; width:50%;}
+
+.access_code{box-sizing:border-box;}
+
+.access_code p{ text-align:center;}
+
+.bg .logged_gst{     margin-left:3% !important;}
+
+.pwd_wrapper{ float:left;  }
+
+ .signIn 
+ {
+width:85%; position:relative;
+padding:10px; border:solid 1px #d6d6d6; /* Permalink - use to edit and share this gradient: https://
+colorzilla.com/gradient-editor/#f7f7f7+0,ffffff+100 */
+background: #f7f7f7; /* Old browsers */
+background: -moz-linear-gradient(top,  #f7f7f7 0%, #ffffff 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top,  #f7f7f7 0%,#ffffff 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom,  #f7f7f7 0%,#ffffff 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f7f7f7', endColorstr='#ffffff',GradientType=0 ); /* IE6-9 */
+border-radius:6px; margin-top:14px; text-align:center;  margin-bottom:10px;  }
+ 
+ .signIn  h1{ color:#2d2d2d;  font-family:'SourceSansPro-Bold'; font-size:15px;  text-shadow: 1px 1px 1px #eee;}
+  .signIn  h2{ color:#000;  font-family:'source_sans_prosemibold'; font-size:15px; margin-top:10px;}
+  
+   .signIn  h2 input{ vertical-align:middle; display:inline-block; margin-right:5px; }
+   
+   .signIn  h2 span{ font-size:15px; font-family:'source_sans_prosemibold'; 
+                     color:#1e1e1e; font-weight:normal !important; vertical-align:middle; display:inline-block;  }
+    .signIn img{ display: inline-block; vertical-align: top; }
+
+
+    .close_btn{position:absolute; top:0px; right:15px; top:15px; cursor:pointer;}
+    
+     .signIn  a{display:inline-block;}
+    
+   .terms_stcn{ padding-top:5px;}
+   
+   .info_sctn{width:40em; font-size:14px; background:#fff;  padding:10px; border-radius:10px;-webkit-box-shadow: 1px 1px 5px 0px rgba(0,0,0,0.74);
+-moz-box-shadow: 1px 1px 5px 0px rgba(0,0,0,0.74); display:none;  min-height: 170px; box-sizing:border-box;  padding:20px;
+box-shadow: 1px 1px 5px 0px rgba(0,0,0,0.74); position:absolute; z-index:2000; top:20%; left:0em; text-align:left;}
+
+.info1{ margin-left: 5px;}
+               
+.info_sctn h3{ font-family:'source_sans_prosemibold'; font-size: 16px; color:#2d2d2d; margin-top:20px;}
+
+               .info_sctn p{ font-size:14px; font-family:'source_sans_proregular'; margin-top: 10px; } 
+               
+               #popup_w{ position:absolute; top:0px; left:0px; width:100%; display:none;
+                          min-height:500px; background:rgba(0,0,0,.6); z-index:2000; }
+                          
+                          
+        .info_sctn img{ cursor:pointer;} 
+        
+        .gst_details2{   box-sizing: border-box; background:none; min-width:40%; margin:0 auto; float:none;
+                       text-align:left;min-height:390px; margin-top:0px; box-sizing:border-box;  padding-left:0%; position:relative}
+                       
+                       .gst_set1{position:relative;   
+  border:solid 0px red; min-width:250px; display: inline-block;  top:100px; margin:0 auto;left: 40%; top:100px;
+transform: translateX(-40%);}
+        
+        .gst_set1 p{ text-align:left;}
+        .gst_details2 h1{ font-size:20px; color:#000;  font-family:source_sans_prosemibold'';  white-space:nowrap;
+margin-bottom:15px; }
+        
+        .gst_details2 h2{ font-family:'SourceSansPro-Bold'; font-size:14px; margin-bottom:5px;   }
+        
+         .gst_details2 ul li{ display:block; list-style:none;}
+        
+         .gst_details{ float:right !important;  box-sizing: border-box; padding-top:50px; } 
+         
+         .gst_details2 table{ width:100%; }
+         
+         .gst_details2 tr{ float:none;}
+         
+          .gst_details2 tr td{ padding-right:20px;}
+          
+         
+          
+          .gst_details2 tr td input{ display:inline-block; vertical-align:middle; margin-right:5px;}
+          
+          .gst_details2 tr td label{ display:inline-block; vertical-align:middle; font-size:14px;
+                                      font-family:'source_sans_prosemibold';}
+                                      
+ .msg_wrapper{  position: relative;
+  width: 100%;
+  height: 500px; border:solid 0px red;}
+  
+  .gst_msg {
+  position: absolute; text-align:center;
+  top: 50%; left: 50%;
+  transform: translate(-50%,-50%);
+  border:solid 0px red;
+  height: auto;display:inline-block;
+}
+
+  .gst_msg .terms_stcn{ text-align:center; margin-top:10px;} 
+  
+.gst_msg h2{ font-size:20px; font-family:verdana !important;  white-space:nowrap}
+
+.terms_sctn{ position:absolute; bottom:0px; bottom: 2%; left: 50%;  width:280px; 
+  transform: translate(-50%,-50%);}
+  
+ .gst_set1 p label{    display: inline-block;
+    width: 11em;
+    vertical-align: middle;}
+    
+     .gst_set1 p{ margin-bottom:10px;}
+ 
+  .terms_sctn2{ position:relative; margin-top:30px;   }
+  
+ .terms_sctn2 span{     display:block;  font-family: 'source_sans_proregular'; font-size:11px; font-weight:normal; margin-bottom:0px !important; }
+  
+.terms_sctn span{  font-family: 'source_sans_proregular'; font-size:12px;}
+
+ 
+.return_gst{ padding-top:35px; box-sizing:border-box; background:none; width:50%;  display:none;
+              margin-left:0%;  padding-left:0%; text-align:center;}
+
+
+.access_code .bodytexterror1{font-size:14px; font-family:'source_sans_prosemibold';}
+
+.wlcm_msg1 .msg_wrapper{ height:400px !important;}
+
+.wlcm_msg1 .itc_ad img{ top:0px; max-width:100%; height:auto;   margin-top:30px; margin-bottom:20px;}
+
+.wlcm_msg1 .instructions { background-position:right center; margin-left:0%;  width:51%;}
+.lbl_msg1{ display:inline-block; margin-top:10px;  margin-bottom:20px;}
+
+.wlcm_msg1 .access_code{ width:49%;}
+
+
+.access_code .form_fields1{ margin-top:20px;  font-family: 'SourceSansPro-Bold';
+    font-size: 14px; margin-bottom:10px;}
+    
+    
+    .itc_ad2{ text-align:center; width:auto; margin:0 auto; float:none !important;}
+                      
+ @media screen and ( max-width: 1280px) 
+ {
+  
+
+ .promo_banner{ height:250px;}
+ 
+ .txt_promo1{ font-size:16px;}
+ 
+ .txt_promo2{font-size:14px;}
+ 
+ .reserve_btn{ margin-bottom:0px;}
+ 
+ .reserve_btn a{ font-size:14px;padding:3px 1px; line-height:25px;}
+ 
+ .txt_promo3{ padding-top:20px; font-size:12px;}
+ 
+ .gst_set1{ width:85%;}
+
+.signIn{width:36em;}
+
+ }
+ 
+ 
+  @media screen and ( max-width: 1024px) 
+ {
+ 	
+ 	
+ 	.txt_promo1{ padding-top:5px;} 
+ 
+ .promo_banner{ height:200px;}
+ 
+ .txt_promo1{ font-size:12px;}
+ 
+ .txt_promo2{font-size:12px; margin-bottom:10px;}
+ 
+ .reserve_btn{ margin-bottom:0px;}
+ 
+ .reserve_btn a{ font-size:12px;padding:3px 1px; line-height:25px;}
+ 
+ .txt_promo3{ padding-top:10px; font-size:11px;}
+
+ .gst_details2{ padding-left:0%;}
+ 
+ .gst_details2 tr td{padding-right:0px;}
+ 
+.gst_set1{ width:80%;}
+
+.gst_set1 p label{ width:auto; display:block;}
+
+ .signIn{ width:85%;}
+
+ 
+.return_gst{ padding-left:0%;}
+
+.signIn h1 br { display:none;}
+
+.terms_section{left:4em !important;}
+
+.terms1{left:50% !important}
+
+.pwd_info input{ display:block;}
+
+.gst_details2 h1{ font-size:15px;}
+ 
+ 
+ }

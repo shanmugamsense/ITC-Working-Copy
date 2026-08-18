@@ -1,0 +1,457 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{2F4A47A9-D210-435D-8702-98C5994EBBB2}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Soaltee</RootNamespace>
+    <AssemblyName>Soaltee</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <MyType>Custom</MyType>
+    <UseIISExpress>false</UseIISExpress>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>Soaltee.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>Soaltee.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DataBaseV3, Version=1.0.4220.21543, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\DataBaseV3.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.MSXML2">
+      <HintPath>C:\Users\Subbu\Desktop\Interop.MSXML2.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="LoggerV3, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\Subbu\Desktop\LoggerV3.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsense.Mobile, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Microsense.Mobile.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PMSPkgV1_0, Version=1.0.9721.23500, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\PMSPackage\bin\PMSPkgV1_0.dll</HintPath>
+    </Reference>
+    <Reference Include="security, Version=1.0.2525.24371, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\security.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="tik4net">
+      <HintPath>C:\Users\Subbu\Desktop\tik4net.dll</HintPath>
+    </Reference>
+    <Reference Include="tik4net.objects">
+      <HintPath>C:\Users\Subbu\Desktop\tik4net.objects.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Collections.Specialized" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Text" />
+    <Import Include="System.Text.RegularExpressions" />
+    <Import Include="System.Web" />
+    <Import Include="System.Web.Caching" />
+    <Import Include="System.Web.SessionState" />
+    <Import Include="System.Web.Security" />
+    <Import Include="System.Web.Profile" />
+    <Import Include="System.Web.UI" />
+    <Import Include="System.Web.UI.WebControls" />
+    <Import Include="System.Web.UI.WebControls.WebParts" />
+    <Import Include="System.Web.UI.HtmlControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BillPost.aspx" />
+    <Content Include="bin\DataBaseV3.dll" />
+    <Content Include="bin\FidelioSMSV2Result.dll" />
+    <Content Include="bin\FreeAccessWithTimeLimit.dll" />
+    <Content Include="bin\LoggerService.dll" />
+    <Content Include="bin\LoggerV3.dll" />
+    <Content Include="bin\MsgQueueV3.dll" />
+    <Content Include="bin\Newtonsoft.Json.dll" />
+    <Content Include="bin\PMSPkgV1_0.dll" />
+    <Content Include="bin\PMSPkgV1_0.pdb" />
+    <Content Include="bin\PMSPkgV1_0.xml" />
+    <Content Include="bin\RoomFreeAccess.dll" />
+    <Content Include="bin\security.dll" />
+    <Content Include="bin\Soaltee.dll" />
+    <Content Include="bin\Soaltee.pdb" />
+    <Content Include="bin\Soaltee.xml" />
+    <Content Include="bin\TekRadiusV1.dll" />
+    <Content Include="bin\TekRadiusV1.pdb" />
+    <Content Include="bin\TekRadiusV1.xml" />
+    <Content Include="bin\Web2WinInterface.dll" />
+    <Content Include="couponlogin.aspx" />
+    <Content Include="couponlogin1.aspx" />
+    <Content Include="css\soaltee.css" />
+    <Content Include="Default.aspx" />
+    <Content Include="faq.aspx" />
+    <Content Include="fonts\fonts.css" />
+    <Content Include="fonts\fonts1.css" />
+    <Content Include="fonts\Source Sans Pro Bold.html" />
+    <Content Include="fonts\Source Sans Pro Bold.svg" />
+    <Content Include="fonts\Source Sans Pro Semibold.html" />
+    <Content Include="fonts\Source Sans Pro Semibold.svg" />
+    <Content Include="fonts\Source Sans Pro.html" />
+    <Content Include="fonts\Source Sans Pro.svg" />
+    <Content Include="fonts\verdana-demo.html" />
+    <Content Include="fonts\verdana-webfont.svg" />
+    <Content Include="fonts\verdanab-webfont.svg" />
+    <Content Include="Global.asax" />
+    <Content Include="Guestdet.aspx" />
+    <Content Include="guestdet1.aspx" />
+    <Content Include="images\alert.png" />
+    <Content Include="images\bg2.jpg" />
+    <Content Include="images\bg3.jpg" />
+    <Content Include="images\customRadioCheck.png" />
+    <Content Include="images\footer_bg.png" />
+    <Content Include="images\icon1.png" />
+    <Content Include="images\logo.png" />
+    <Content Include="images\mob_logo.jpg" />
+    <Content Include="js\customRadioCheck.js" />
+    <Content Include="js\jquery-1.9.1.js" />
+    <Content Include="js\setting.js" />
+    <Content Include="Mifilogin.aspx" />
+    <Content Include="Mifilogin1.aspx" />
+    <Content Include="Mifilogin2.aspx" />
+    <Content Include="Mifilogin3.aspx" />
+    <Content Include="Mifilogin4.aspx" />
+    <Content Include="Mifilogin5.aspx" />
+    <Content Include="popup\blank.gif" />
+    <Content Include="popup\fancybox_loading%402x.gif" />
+    <Content Include="popup\fancybox_loading.gif" />
+    <Content Include="popup\fancybox_overlay.png" />
+    <Content Include="popup\fancybox_sprite%402x.png" />
+    <Content Include="popup\fancybox_sprite.png" />
+    <Content Include="popup\helpers\fancybox_buttons.png" />
+    <Content Include="popup\helpers\jquery.fancybox-buttons.css" />
+    <Content Include="popup\helpers\jquery.fancybox-buttons.js" />
+    <Content Include="popup\helpers\jquery.fancybox-media.js" />
+    <Content Include="popup\helpers\jquery.fancybox-thumbs.css" />
+    <Content Include="popup\helpers\jquery.fancybox-thumbs.js" />
+    <Content Include="popup\jquery.fancybox.css" />
+    <Content Include="popup\jquery.fancybox.js" />
+    <Content Include="popup\jquery.fancybox.pack.js" />
+    <Content Include="Terms.html" />
+    <Content Include="TermsCond.aspx" />
+    <Content Include="usererror.aspx" />
+    <Content Include="userinfo.aspx" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BC.Master.designer.vb">
+      <DependentUpon>BC.Master</DependentUpon>
+    </Compile>
+    <Compile Include="BC.Master.vb">
+      <DependentUpon>BC.Master</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="BCACCESS.vb" />
+    <Compile Include="BCACCESS1.vb" />
+    <Compile Include="BillPost.aspx.designer.vb">
+      <DependentUpon>BillPost.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BillPost.aspx.vb">
+      <DependentUpon>BillPost.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="clsdata.vb" />
+    <Compile Include="couponlogin.aspx.designer.vb">
+      <DependentUpon>couponlogin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="couponlogin.aspx.vb">
+      <DependentUpon>couponlogin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="couponlogin1.aspx.designer.vb">
+      <DependentUpon>couponlogin1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="couponlogin1.aspx.vb">
+      <DependentUpon>couponlogin1.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.vb">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.vb">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="ErrorClass.vb" />
+    <Compile Include="faq.aspx.designer.vb">
+      <DependentUpon>faq.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="faq.aspx.vb">
+      <DependentUpon>faq.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Global.asax.vb">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="gp.vb" />
+    <Compile Include="gp2.vb" />
+    <Compile Include="Guestdet.aspx.designer.vb">
+      <DependentUpon>Guestdet.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Guestdet.aspx.vb">
+      <DependentUpon>Guestdet.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="guestdet1.aspx.designer.vb">
+      <DependentUpon>guestdet1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="guestdet1.aspx.vb">
+      <DependentUpon>guestdet1.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Mifilogin.aspx.designer.vb">
+      <DependentUpon>Mifilogin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mifilogin.aspx.vb">
+      <DependentUpon>Mifilogin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mifilogin1.aspx.designer.vb">
+      <DependentUpon>Mifilogin1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mifilogin1.aspx.vb">
+      <DependentUpon>Mifilogin1.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Mifilogin2.aspx.designer.vb">
+      <DependentUpon>Mifilogin2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mifilogin2.aspx.vb">
+      <DependentUpon>Mifilogin2.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Mifilogin3.aspx.designer.vb">
+      <DependentUpon>Mifilogin3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mifilogin3.aspx.vb">
+      <DependentUpon>Mifilogin3.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Mifilogin4.aspx.designer.vb">
+      <DependentUpon>Mifilogin4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mifilogin4.aspx.vb">
+      <DependentUpon>Mifilogin4.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Mifilogin5.aspx.designer.vb">
+      <DependentUpon>Mifilogin5.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mifilogin5.aspx.vb">
+      <DependentUpon>Mifilogin5.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\MyExtensions\MyWebExtension.vb">
+      <VBMyExtensionTemplateID>Microsoft.VisualBasic.Web.MyExtension</VBMyExtensionTemplateID>
+      <VBMyExtensionTemplateVersion>1.0.0.0</VBMyExtensionTemplateVersion>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="soaltee.Master.designer.vb">
+      <DependentUpon>soaltee.Master</DependentUpon>
+    </Compile>
+    <Compile Include="soaltee.Master.vb">
+      <DependentUpon>soaltee.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TermsCond.aspx.designer.vb">
+      <DependentUpon>TermsCond.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TermsCond.aspx.vb">
+      <DependentUpon>TermsCond.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="usererror.aspx.designer.vb">
+      <DependentUpon>usererror.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="usererror.aspx.vb">
+      <DependentUpon>usererror.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="userinfo.aspx.designer.vb">
+      <DependentUpon>userinfo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="userinfo.aspx.vb">
+      <DependentUpon>userinfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BC.Master" />
+    <None Include="fonts\Source Sans Pro Bold.eot" />
+    <None Include="fonts\Source Sans Pro Bold.otf" />
+    <None Include="fonts\Source Sans Pro Bold.ttf" />
+    <None Include="fonts\Source Sans Pro Bold.woff" />
+    <None Include="fonts\Source Sans Pro Bold.woff2" />
+    <None Include="fonts\Source Sans Pro Semibold.eot" />
+    <None Include="fonts\Source Sans Pro Semibold.otf" />
+    <None Include="fonts\Source Sans Pro Semibold.ttf" />
+    <None Include="fonts\Source Sans Pro Semibold.woff" />
+    <None Include="fonts\Source Sans Pro Semibold.woff2" />
+    <None Include="fonts\Source Sans Pro.eot" />
+    <None Include="fonts\Source Sans Pro.otf" />
+    <None Include="fonts\Source Sans Pro.ttf" />
+    <None Include="fonts\Source Sans Pro.woff" />
+    <None Include="fonts\Source Sans Pro.woff2" />
+    <None Include="fonts\verdana-webfont.eot" />
+    <None Include="fonts\verdana-webfont.ttf" />
+    <None Include="fonts\verdana-webfont.woff" />
+    <None Include="fonts\verdanab-webfont.eot" />
+    <None Include="fonts\verdanab-webfont.ttf" />
+    <None Include="fonts\verdanab-webfont.woff" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="popup\helpers\Thumbs.db" />
+    <None Include="popup\helpers\vssver.scc" />
+    <None Include="popup\Thumbs.db" />
+    <None Include="popup\vssver.scc" />
+    <Content Include="soaltee.Master" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>57128</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

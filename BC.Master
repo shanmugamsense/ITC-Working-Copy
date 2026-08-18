@@ -1,0 +1,66 @@
+
+
+<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="BC.master.vb" Inherits="Soaltee.BC" %>
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+    <title>ITC Sonar & Royal Bengal</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+    <link href="site1.css" rel="stylesheet" type="text/css" />
+    <link href="images1/welcomgroup.ico" type="image/x-icon" rel="shortcut icon" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="BaseForm" runat="server">
+    <div id="wrapper">
+        <div id="content_left">
+            <div class="logo">
+                <asp:Image id="k1" runat="server" ImageUrl="images1/logo2.jpg" />  
+               <%-- <img id="k1" runat="server"  src="images1/logo2.jpg" alt="" />--%>
+            </div>
+            <h1>
+                <img src="images1/header.gif" alt="" />
+            </h1>
+            <asp:ContentPlaceHolder ID="FreeSitesContentPlaceHolder" runat="server">
+                <div class="free_sites">
+                    <ul>
+                        <li><a href="http://www.itchotels.in" target="_blank">ITC Hotels </a></li>
+                        <li><a href="http://www.welcomzestlounge.in" target="_blank">WelcomZest Lounge</a></li>
+                        <li><a href="http://www.itcportal.com" target="_blank">ITC Portal</a></li>
+                        <li><a href="http://www.starwoodhotels.com" target="_blank">Starwood Hotels</a></li>
+                    </ul>
+                </div>
+            </asp:ContentPlaceHolder>
+            <div class="pattern_bottom">
+                <img src="images1/pattern_bottom.jpg" alt="" />
+            </div>
+        </div>
+        <div id="content_right">
+            <h2>
+                <img src="images1/assitance_bg.jpg" alt="" />
+            </h2>
+            <asp:ContentPlaceHolder ID="PageContentPlaceHolder" runat="server">
+        
+            </asp:ContentPlaceHolder>            
+        </div>
+        <div class="page_roll">
+            <img src="images1/page_roll.jpg" alt="" />
+        </div>       
+    </div>
+     <div id="footer">
+        <img src="images1/footer.png" alt="" />
+    </div>
+    <div id="ScriptSection">
+        <script src="jsLib/jquery-1.4.2.min.js" type="text/javascript"></script>
+        <script src="jsLib/DD_roundies.uicornerfix.js" type="text/javascript"></script>
+        <asp:ContentPlaceHolder ID="ScriptContentPlaceHolder" runat="server">
+        
+        </asp:ContentPlaceHolder>
+    </div>
+    </form>
+</body>
+</html>
