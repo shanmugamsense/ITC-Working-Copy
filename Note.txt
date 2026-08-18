@@ -1,0 +1,33 @@
+
+Project Title: PMSPackageV2
+============================
+
+
+
+Uploaded on  : 07-Jul-2011
+------------
+Requested by : Niranjan, MSPL, niranjan@microsenseindia.com
+Requested on : Tuesday, July 05, 2011 3:23 PM 
+
+Request      : Nomadix was not reachable at first login time, In that time bill was posted but not updated the "logdetails" Table. because Nomadix return the "TIMEDOUT" message.
+
+Modified by  : Kannan, Chennai, kannan@microsenseindia.com
+Modified on  : 06-Jul-2011
+Uploaded by  : kannan, Chennai, kannan@microsenseindia.com
+
+PMS Name     : Only for FIDELIO based hotel, Now uploaded in IBIS PUNE Server.
+
+***********************************************************************************
+
+Uploaded on  : 06-Jul-2011
+------------
+Requested by : Mr. Raja, MPL, rajad@microsenseindia.com
+Requested on : Tuesday, July 05, 2011 3:23 PM 
+
+Request      : In OPERA PMS First login time raise the authorize command, Nomadix return "INVALID_USER" after raise the "USER_PAYMENT" command. Guest try next time immediatly, Nomadix return "VALID_USER", that time no need to raise "USER_PAYMENT" command, Simple give the access for the user.
+
+Modified by  : Kannan, Chennai, kannan@microsenseindia.com
+Modified on  : 06-Jul-2011
+Uploaded by  : kannan, Chennai, kannan@microsenseindia.com
+
+PMS Name     : Only for OPERA (Nomadix PMS)

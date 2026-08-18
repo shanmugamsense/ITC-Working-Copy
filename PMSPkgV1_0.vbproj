@@ -1,0 +1,470 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <ProductVersion>8.0.30319</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3F1277E2-BD51-470B-BFC0-EEF0EAF82C31}</ProjectGuid>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon />
+    <AssemblyKeyContainerName />
+    <AssemblyName>PMSPkgV1_0</AssemblyName>
+    <AssemblyOriginatorKeyFile />
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <RootNamespace>PMSPkgV1_0</RootNamespace>
+    <StartupObject>PMSPkgV1_0.%28None%29</StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <MyType>Windows</MyType>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <UseIISExpress>false</UseIISExpress>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>PMSPkgV1_0.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile />
+    <DefineConstants />
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>full</DebugType>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>PMSPkgV1_0.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile />
+    <DefineConstants />
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>none</DebugType>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DataBaseV3">
+      <HintPath>Ref\DataBaseV3.dll</HintPath>
+    </Reference>
+    <Reference Include="FidelioSMSV2Result, Version=1.0.5317.29855, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\FIDELIO-SMS-Result\FidelioSMSV2Result-V2\bin\FidelioSMSV2Result.dll</HintPath>
+    </Reference>
+    <Reference Include="FreeAccessWithTimeLimit">
+      <HintPath>Ref\FreeAccessWithTimeLimit.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.MSXML2, Version=6.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>bin\Interop.MSXML2.dll</HintPath>
+    </Reference>
+    <Reference Include="LoggerService">
+      <HintPath>Ref\LoggerService.dll</HintPath>
+    </Reference>
+    <Reference Include="LoggerV3">
+      <HintPath>Ref\LoggerV3.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.MSXML, Version=18.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Office.Interop.Graph, Version=14.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="MsgQueueV3">
+      <HintPath>Ref\MsgQueueV3.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Ref\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="RoomFreeAccess, Version=1.0.5641.27631, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\Kannan\FreeAccessPackage\SQLServer\Version1\RoomFreeAccess\bin\RoomFreeAccess.dll</HintPath>
+    </Reference>
+    <Reference Include="security">
+      <HintPath>..\ITCGuestApp\bin\security.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.DirectoryServices">
+      <Name>System.DirectoryServices</Name>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.Web">
+      <Name>System.Web</Name>
+    </Reference>
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services">
+      <Name>System.Web.Services</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="TekRadiusV1, Version=1.0.7802.15627, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\TekRadiusV1\VS2010-FrameWork4.0\bin\TekRadiusV1.dll</HintPath>
+    </Reference>
+    <Reference Include="Web2WinInterface, Version=1.0.5159.19694, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ReferenceFiles\Web2WinInterface.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Web" />
+    <Import Include="System.Web.UI" />
+    <Import Include="System.Web.UI.HtmlControls" />
+    <Import Include="System.Web.UI.WebControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AAAService.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ADCBill720.vb" />
+    <Compile Include="AmadeusPMSV001.vb" />
+    <Compile Include="ASRAPIAuth.vb" />
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="AmadeusPMSV300.vb" />
+    <Compile Include="ADC.vb" />
+    <Compile Include="ADCAuth500.vb" />
+    <Compile Include="ADCAuth600.vb" />
+    <Compile Include="ADCAuth700.vb" />
+    <Compile Include="ADCAuth710.vb" />
+    <Compile Include="AMDPMSBillWithMiFiV1.vb" />
+    <Compile Include="AMDPMSWithMiFiV1.vb" />
+    <Compile Include="Coupon_MiADC001.vb" />
+    <Compile Include="Coupon_MiADCBill001.vb" />
+    <Compile Include="FIASPMSBillWithMiFiV1.vb" />
+    <Compile Include="FIASPMSWithMiFiV1.vb" />
+    <Compile Include="PushSMSGupShup.vb" />
+    <Compile Include="IDSPMSBillWithMiFiV1.vb" />
+    <Compile Include="IDSPMSWithMiFiV1.vb" />
+    <Compile Include="MobileAPP004.vb" />
+    <Compile Include="CouponV093.vb" />
+    <Compile Include="IDSPMSV240.vb" />
+    <Compile Include="FIASPMSV720.vb" />
+    <Compile Include="MobileAPP003.vb" />
+    <Compile Include="MobileAPPBILLV002.vb" />
+    <Compile Include="MobileAPP002.vb" />
+    <Compile Include="CouponV092.vb" />
+    <Compile Include="FIASPMSV710.vb" />
+    <Compile Include="CouponV091.vb" />
+    <Compile Include="CouponV009.vb" />
+    <Compile Include="FIASPMSV008.vb" />
+    <Compile Include="MobileAPPBILLV001.vb" />
+    <Compile Include="MobileAPP001.vb" />
+    <Compile Include="Coupon_CoovaChilliV001.vb" />
+    <Compile Include="BillService.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="BlockMAC.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="BlockRoom.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="CCookies.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="CLSPMSV300.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="AdsHimsV100.vb" />
+    <Compile Include="AdsHimsBillV100.vb" />
+    <Compile Include="AdsHimsBillV300.vb" />
+    <Compile Include="FIASPMSV700.vb" />
+    <Compile Include="FidealioPMSV500.vb" />
+    <Compile Include="FIASPMSV006.vb" />
+    <Compile Include="FidealioPMSV400.vb" />
+    <Compile Include="FidealioPMSV2396.vb" />
+    <Compile Include="CouponV001.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="CouponV002.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="CouponV003.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="CouponV004.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="CouponV008.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="CPlan.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="CSysConfig.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DbaseService.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ELINACouponBILLV001.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ELINACouponV001.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ElinaFidelioPMSBillV200.vb" />
+    <Compile Include="ElinaFidelioPMSV200.vb" />
+    <Compile Include="ELINAIDSPMSBILLV100.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ELINAIDSPMSV100.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FIASPMSV001.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FIASPMSV002.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FIASPMSV003.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FIASPMSV004.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FIASPMSV005.vb" />
+    <Compile Include="FidealioPMSV232.vb" />
+    <Compile Include="FidealioPMSV232A.vb" />
+    <Compile Include="FidealioPMSV232B.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FidealioPMSV232D.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FidealioPMSV232E.vb" />
+    <Compile Include="FidealioPMSV233.vb" />
+    <Compile Include="FidealioPMSV233A.vb" />
+    <Compile Include="FidealioPMSV237.vb" />
+    <Compile Include="FidealioPMSV238.vb" />
+    <Compile Include="FidealioPMSV239.vb" />
+    <Compile Include="FidealioPMSV2392.vb" />
+    <Compile Include="FidealioPMSV2394.vb" />
+    <Compile Include="FidealioPMSV2395.vb" />
+    <Compile Include="FidealioPMSV300.vb" />
+    <Compile Include="FidelioPMS_006.vb" />
+    <Compile Include="FourIPNETCouponBillV002.vb" />
+    <Compile Include="FourIPNETCouponV001.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FourIPNETCouponV002.vb" />
+    <Compile Include="FreeAccess.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Gateway.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Global.asax.vb">
+      <DependentUpon>Global.asax</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="GuestService.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="IDSPMSBillWith4IPNETV2.vb" />
+    <Compile Include="IDSPMSV200.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="IDSPMSV220 .vb" />
+    <Compile Include="IDSPMSV300.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="IDSPMSV400.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="IDSPMSV500.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="IDSPMSV600.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="IDSPMSWith4IPNETV1.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="IDSPMSWith4IPNETV2.vb" />
+    <Compile Include="LoggerService.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="LogInOutService.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="MailService.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Nomadix.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="OperaPMSP029.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="OperaPMSP0291.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="OperaPMSP0292.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="OperaPMSRLP031.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="OperaPMSRLP032.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="OperaPMSRLP034.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="OPERAPMSRLPN4.vb" />
+    <Compile Include="OperaPMSRP030.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="PLWatch.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="PMS.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="PMSCommonFun.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ProcessService.vb" />
+    <Compile Include="PUSHSMSV1.vb" />
+    <Compile Include="PUSHSMSV2.vb" />
+    <Compile Include="UserContext.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="WINHMSV1.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="WINHMSV2.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="WINHMSV3.vb" />
+    <Content Include="Global.asax" />
+    <Content Include="Note.txt" />
+    <Content Include="ReadMe.txt" />
+    <Content Include="ReferenceFiles\DataBaseV3.dll" />
+    <Content Include="ReferenceFiles\FreeAccessWithTimeLimit.dll" />
+    <Content Include="ReferenceFiles\LoggerService.dll" />
+    <Content Include="ReferenceFiles\LoggerV3.dll" />
+    <Content Include="ReferenceFiles\MsgQueueV3.dll" />
+    <Content Include="ReferenceFiles\security.dll" />
+    <Content Include="ReferenceFiles\SeparateBillPost\FidelioSMSV2Result.dll" />
+    <Content Include="ReferenceFiles\SingleShot_Auth_Bill\FidelioSMSV2Result.dll" />
+    <Content Include="ReferenceFiles\Web2WinInterface.dll" />
+    <EmbeddedResource Include="Global.asax.resx">
+      <DependentUpon>Global.asax.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\" />
+    <Folder Include="My Project\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="MSXML2">
+      <Guid>{F5078F18-C551-11D3-89B9-0000F81FE221}</Guid>
+      <VersionMajor>3</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent />
+    <PostBuildEvent />
+  </PropertyGroup>
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>54489</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost/HotelProject/PMSPkgV1_0/SQL_Server_PMSPkgV2_0</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
